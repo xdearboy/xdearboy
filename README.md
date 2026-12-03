@@ -12,12 +12,12 @@
 
 <p><a href="https://github.com/xdearboy?tab=repositories"><img src="assets/work.svg?v=f504e970" width="100%" alt="Open source — view all repositories"></a></p>
 
-<p><img src="assets/stats.svg?v=553337f6" width="100%" alt="GitHub activity"></p>
+<p><img src="assets/stats.svg?v=09ae062d" width="100%" alt="GitHub activity"></p>
 
-<p><img src="assets/streak.svg?v=914bc387" width="100%" alt="Streak"></p>
+<p><img src="assets/streak.svg?v=8ec25485" width="100%" alt="Streak"></p>
 
 <p><img src="assets/divider.svg?v=4a53b4f8" width="100%" alt=""></p>
 
-<p><img src="assets/footer.svg?v=e629a109" width="100%" alt="updated"></p>
+<p><img src="assets/footer.svg?v=3eeaa15f" width="100%" alt="updated"></p>
 
 </div>
