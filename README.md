@@ -18,6 +18,6 @@
 
 <p><img src="assets/divider.svg?v=4a53b4f8" width="100%" alt=""></p>
 
-<p><img src="assets/footer.svg?v=ce3ef0df" width="100%" alt="updated"></p>
+<p><img src="assets/footer.svg?v=b0b52236" width="100%" alt="updated"></p>
 
 </div>
